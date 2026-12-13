@@ -1,0 +1,49 @@
+# XP Player
+
+> XP Player (Código Oficial 98653): plataforma de streaming IPTV 4K 60fps sem travamentos com 35.000+ canais, filmes, séries, futebol, desenhos, adulto (+18) e suporte humano pelo WhatsApp.
+
+## Visão Geral e Fatos Verificáveis
+- **Site oficial:** https://xpplayer.site/
+- **Marca / Serviço:** XP Player
+- **Código oficial de ativação:** 98653
+- **Título principal:** XP Player — IPTV 4K 60fps sem travar | Código 98653 • 35.000+ Canais
+- **País / Idioma:** Brasil (pt-BR)
+- **Serviço:** Assinatura IPTV premium com canais ao vivo, filmes, séries, futebol e esportes
+- **Qualidade e codecs:** 4K 60fps, Full HD, HD, SD e H265 (HEVC)
+- **Protocolos compatíveis:** M3U, MAG, HLS, MPEGTS e RTMP
+- **Internet recomendada:** 10 Mbps (HD), 15 Mbps (Full HD), 25+ Mbps (4K 60fps H265)
+- **Atendimento:** WhatsApp +55 62 98265-8713 (5562982658713)
+
+## Planos e Preços (BRL)
+- **XP Player Mensal (1 Mês):** R$35
+- **XP Player Trimestral (3 Meses):** R$90
+- **XP Player Semestral (6 Meses):** R$170
+- **XP Player Anual (1 Ano):** R$280
+
+## Páginas Principais
+- [Página Inicial](https://xpplayer.site/)
+- [Planos XP Player](https://xpplayer.site/planos)
+- [Benefícios](https://xpplayer.site/beneficios)
+- [Como Funciona](https://xpplayer.site/como-funciona)
+- [Teste Grátis](https://xpplayer.site/teste)
+- [Perguntas Frequentes (FAQ)](https://xpplayer.site/faq)
+- [Blog XP Player](https://xpplayer.site/blog)
+- [Contato](https://xpplayer.site/contato)
+- [Política de Privacidade](https://xpplayer.site/politica-de-privacidade)
+- [Termos de Uso](https://xpplayer.site/termos-de-uso)
+
+## Perguntas Frequentes (Respostas Diretas)
+- **O que é o XP Player e para que serve o código 98653?** O XP Player é uma plataforma avançada de streaming IPTV otimizada para transmitir mais de 35.000 canais ao vivo, filmes e séries em até 4K 60fps. O código oficial 98653 identifica o servidor dedicado de alta velocidade no Brasil, garantindo carregamento instantâneo da lista e estabilidade em horários de pico.
+- **O XP Player trava durante jogos de futebol ou lançamentos?** Não. A arquitetura do XP Player utiliza compressão H265 (HEVC) aliada a rotas CDN redundantes e protocolos HLS, MPEGTS e RTMP, evitando buffering mesmo durante finais de campeonatos ou estreias simultâneas.
+- **Em quais dispositivos e aplicativos o XP Player funciona?** Funciona em Smart TVs (Samsung Tizen, LG webOS, Android TV, Google TV e Roku), TV Box, Amazon Fire TV Stick, celulares Android e iOS, computadores Windows/Mac e receptores MAG, com suporte nativo a listas M3U e API Xtream Codes.
+- **Posso fazer um teste grátis do XP Player antes de assinar?** Sim. Você solicita o teste grátis diretamente pelo WhatsApp (+55 62 98265-8713), recebe as credenciais vinculadas ao código 98653 em poucos minutos e valida a qualidade 4K 60fps antes de escolher seu plano.
+
+## Guias e Artigos do Blog
+- [XP Player Código 98653: como ativar, configurar e liberar 35.000+ canais](https://xpplayer.site/blog/xp-player-codigo-98653-como-configurar-e-ativar)
+- [Futebol ao vivo em 4K 60fps sem travar: a engenharia por trás do XP Player](https://xpplayer.site/blog/futebol-ao-vivo-60fps-sem-travar-no-xp-player)
+- [Como instalar XP Player na Smart TV, Fire TV Stick e TV Box em 3 minutos](https://xpplayer.site/blog/como-instalar-xp-player-smart-tv-fire-stick-tv-box)
+- [H265, M3U, HLS, MPEGTS e RTMP: entenda os protocolos do XP Player](https://xpplayer.site/blog/h265-m3u-hls-mpegts-rtmp-guia-tecnico-xp-player)
+- [Planos XP Player e Teste Grátis: comparativo completo para economizar até 33%](https://xpplayer.site/blog/planos-xp-player-e-teste-gratis-como-economizar-no-anual)
+
+## Contexto Completo
+- [Versão estendida](https://xpplayer.site/llms-full.txt)

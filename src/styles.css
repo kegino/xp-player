@@ -1,0 +1,151 @@
+@import "tailwindcss" source(none);
+@import "@fontsource-variable/inter";
+@import "@fontsource-variable/space-grotesk";
+@source "../src";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", "Inter", ui-sans-serif, system-ui, sans-serif;
+
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --radius-2xl: calc(var(--radius) + 8px);
+
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-whatsapp: var(--whatsapp);
+  --color-whatsapp-foreground: var(--whatsapp-foreground);
+  --color-gold: var(--gold);
+
+  --shadow-glow: 0 0 36px -10px rgba(6, 182, 212, 0.55);
+  --shadow-lime: 0 0 30px -10px rgba(132, 204, 22, 0.55);
+  --shadow-card: 0 18px 50px -24px rgba(0, 0, 0, 0.85);
+}
+
+/* Deep Midnight Electric Cyan & Hyper-Lime Tech HUD — XP Player */
+:root {
+  --radius: 0.75rem;
+
+  --background: #050914;
+  --foreground: #ECFEFF;
+
+  --card: #0B1325;
+  --card-foreground: #ECFEFF;
+
+  --popover: #0B1325;
+  --popover-foreground: #ECFEFF;
+
+  /* Primary: Electric Cyan */
+  --primary: #06B6D4;
+  --primary-foreground: #050914;
+
+  --secondary: #101C36;
+  --secondary-foreground: #ECFEFF;
+
+  --muted: #0E1830;
+  --muted-foreground: #94B8C8;
+
+  /* Accent: Hyper-Lime */
+  --accent: #84CC16;
+  --accent-foreground: #050914;
+
+  --destructive: #EF4444;
+  --destructive-foreground: #ECFEFF;
+
+  --border: rgba(6, 182, 212, 0.22);
+  --input: rgba(6, 182, 212, 0.25);
+  --ring: rgba(6, 182, 212, 0.6);
+
+  --whatsapp: #22C55E;
+  --whatsapp-foreground: #050914;
+  --gold: #FACC15;
+}
+
+.dark {
+  color-scheme: dark;
+}
+
+@layer base {
+  * {
+    border-color: var(--color-border);
+  }
+  html {
+    scroll-behavior: smooth;
+    background-color: #050914;
+  }
+  body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+    background-image:
+      radial-gradient(circle at 15% 0%, rgba(6, 182, 212, 0.08), transparent 40%),
+      radial-gradient(circle at 85% 20%, rgba(132, 204, 22, 0.05), transparent 35%);
+  }
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+    letter-spacing: -0.025em;
+  }
+  ::selection {
+    background: rgba(6, 182, 212, 0.45);
+    color: #ECFEFF;
+  }
+}
+
+@utility container-page {
+  width: 100%;
+  margin-inline: auto;
+  padding-inline: 1.25rem;
+  max-width: 82rem;
+}
+
+@utility glass-card {
+  background: rgba(11, 19, 37, 0.84);
+  backdrop-filter: blur(18px) saturate(150%);
+  border: 1px solid rgba(6, 182, 212, 0.22);
+  box-shadow: 0 18px 50px -28px rgba(0, 0, 0, 0.85), inset 0 1px 0 0 rgba(236, 254, 255, 0.05);
+}
+
+@utility hud-panel {
+  background: linear-gradient(160deg, rgba(11, 19, 37, 0.94) 0%, rgba(5, 9, 20, 0.96) 100%);
+  backdrop-filter: blur(18px);
+  border: 1px solid rgba(6, 182, 212, 0.24);
+  box-shadow: 0 20px 60px -28px rgba(0, 0, 0, 0.9), inset 0 1px 0 0 rgba(6, 182, 212, 0.16);
+}
+
+@utility hud-grid-bg {
+  background-image:
+    linear-gradient(to right, rgba(6, 182, 212, 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(6, 182, 212, 0.06) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+@utility gradient-text {
+  background: linear-gradient(120deg, #06B6D4 0%, #67E8F9 48%, #84CC16 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
