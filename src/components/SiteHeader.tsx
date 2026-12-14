@@ -50,7 +50,7 @@ export function SiteHeader() {
               width={36}
               height={36}
               decoding="async"
-              className="size-9 rounded-lg border border-primary/40 shadow-[0_0_18px_rgba(6,182,212,0.4)]"
+              className="size-9 rounded-lg border border-primary/40 shadow-[0_0_18px_rgba(6,182,212,0.4)] transition-transform duration-200 hover:scale-105 drop-shadow-sm"
             />
             <span className="text-foreground">
               XP <span className="text-primary">Player</span>

@@ -17,7 +17,7 @@ export function SiteFooter() {
               height={36}
               loading="lazy"
               decoding="async"
-              className="size-9 rounded-lg border border-primary/40"
+              className="size-9 rounded-lg border border-primary/40 transition-transform duration-200 hover:scale-105 drop-shadow-sm"
             />
             <span>
               XP <span className="text-primary">Player</span>
