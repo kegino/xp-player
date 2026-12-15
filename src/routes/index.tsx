@@ -298,7 +298,7 @@ function Index() {
                     {post.description}
                   </p>
                   <div className="mt-4 flex items-center gap-3 font-mono text-xs text-muted-foreground">
-                    <span>{new Date(post.date).toLocaleDateString("pt-BR")}</span>
+                    <span>{new Date(post.date).toLocaleDateString("pt-BR", { timeZone: "UTC" })}</span>
                     <span aria-hidden="true">•</span>
                     <span className="flex items-center gap-1">
                       <Clock className="size-3 text-primary" aria-hidden="true" /> {post.readTime}
